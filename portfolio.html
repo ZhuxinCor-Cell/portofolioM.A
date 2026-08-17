@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M. Alif Afandi | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            900: '#0B132B', // Very dark blue for main background
+                            800: '#1C2541', // Lighter navy for sections/cards
+                            700: '#3A506B', // Accent navy
+                        },
+                        gold: {
+                            400: '#F4D35E',
+                            500: '#EE9B00', // Main gold
+                            600: '#CA6702', // Darker gold for hover states
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Merriweather', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            background-color: #0B132B;
+            color: #E2E8F0;
+        }
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0B132B;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #3A506B;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #EE9B00;
+        }
+        .gold-gradient-text {
+            background: linear-gradient(90deg, #F4D35E 0%, #EE9B00 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-300 selection:bg-gold-500 selection:text-navy-900 flex flex-col min-h-screen">
+
+    <nav class="fixed w-full z-50 bg-navy-900/90 backdrop-blur-sm border-b border-navy-700/50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex-shrink-0">
+                    <a href="#" class="text-xl font-bold font-serif gold-gradient-text tracking-wider">M.A.</a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#about" class="hover:text-gold-400 px-3 py-2 rounded-md text-sm font-medium transition-colors duration-300">About</a>
+                        <a href="#experience" class="hover:text-gold-400 px-3 py-2 rounded-md text-sm font-medium transition-colors duration-300">Experience</a>
+                        <a href="#skills" class="hover:text-gold-400 px-3 py-2 rounded-md text-sm font-medium transition-colors duration-300">Skills</a>
+                        <a href="#contact" class="hover:text-gold-400 px-3 py-2 rounded-md text-sm font-medium transition-colors duration-300">Contact</a>
+                    </div>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-navy-800 focus:outline-none focus:bg-navy-800 focus:text-white transition duration-150 ease-in-out" aria-label="Main menu" aria-expanded="false">
+                        <svg class="block h-6 w-6" stroke="currentColor" fill="none" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden bg-navy-800 border-b border-navy-700" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 sm:px-3">
+                <a href="#about" class="block hover:text-gold-400 hover:bg-navy-700 px-3 py-2 rounded-md text-base font-medium">About</a>
+                <a href="#experience" class="block hover:text-gold-400 hover:bg-navy-700 px-3 py-2 rounded-md text-base font-medium">Experience</a>
+                <a href="#skills" class="block hover:text-gold-400 hover:bg-navy-700 px-3 py-2 rounded-md text-base font-medium">Skills</a>
+                <a href="#contact" class="block hover:text-gold-400 hover:bg-navy-700 px-3 py-2 rounded-md text-base font-medium">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow">
+        <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden flex items-center justify-center min-h-[80vh]">
+            <!-- Decorative background elements -->
+            <div class="absolute top-0 left-1/2 transform -translate-x-1/2 w-full h-full overflow-hidden -z-10">
+                <div class="absolute -top-40 -right-40 w-96 h-96 bg-navy-700 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob"></div>
+                <div class="absolute top-40 -left-40 w-96 h-96 bg-gold-600 rounded-full mix-blend-multiply filter blur-3xl opacity-10 animate-blob animation-delay-2000"></div>
+            </div>
+
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-gold-500 font-semibold tracking-wide uppercase text-sm mb-4">Mechanical Engineering Graduate</h2>
+                <h1 class="text-4xl sm:text-5xl lg:text-7xl font-bold font-serif text-white mb-6 leading-tight">
+                    Hello, I'm <br class="hidden sm:block" />
+                    <span class="gold-gradient-text">M. Alif Afandi</span>
+                </h1>
+                <p class="mt-4 text-xl sm:text-2xl text-gray-400 italic mb-8 font-serif">
+                    "Tidak ada usaha yang menghianati hasil."
+                </p>
+                <div class="mt-10 flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="#contact" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-navy-900 bg-gold-500 hover:bg-gold-400 transition-all duration-300 shadow-lg shadow-gold-500/30">
+                        Hire Me
+                    </a>
+                    <a href="#experience" class="inline-flex items-center justify-center px-8 py-3 border border-gold-500 text-base font-medium rounded-md text-gold-500 bg-transparent hover:bg-gold-500 hover:text-navy-900 transition-all duration-300">
+                        View My Work
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="py-20 bg-navy-800 relative">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="lg:text-center mb-16">
+                    <h2 class="text-base text-gold-500 font-semibold tracking-wide uppercase">Get To Know Me</h2>
+                    <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-white sm:text-4xl font-serif">
+                        About Me
+                    </p>
+                    <div class="mt-4 w-16 h-1 bg-gold-500 mx-auto rounded"></div>
+                </div>
+                
+                <div class="bg-navy-900 rounded-2xl shadow-xl overflow-hidden border border-navy-700 p-8 lg:p-12 transition-transform duration-300 hover:scale-[1.01]">
+                    <p class="text-lg text-gray-300 leading-relaxed mb-6 text-justify">
+                        I am a dedicated and detail-oriented Mechanical Engineering graduate with hands-on experience in CNC operation, conventional machining (lathe and milling), and industrial maintenance. I am adept at executing precision manufacturing tasks and troubleshooting mechanical faults to minimize machine downtime. 
+                    </p>
+                    <p class="text-lg text-gray-300 leading-relaxed text-justify mb-8">
+                        Highly engaged in community and youth organizations, demonstrating strong teamwork, reliability, and professional pride in delivering high-quality workmanship. I am eager to leverage my technical mechanical skills and a strong work ethic to contribute effectively to a manufacturing or maintenance team.
+                    </p>
+                    
+                    <!-- Education Snapshot inside About -->
+                    <div class="border-t border-navy-700 pt-8 mt-8">
+                        <h3 class="text-xl font-bold text-white mb-4 flex items-center">
+                            <i class="fa-solid fa-graduation-cap text-gold-500 mr-3"></i> Education
+                        </h3>
+                        <div>
+                            <h4 class="text-lg font-semibold text-gold-400">Vocational High School Diploma in Mechanical Engineering (Teknik Mesin)</h4>
+                            <p class="text-gray-400">SMKN 1 Gempol | Gempol, Pasuruan | [Graduation Year]</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="py-20 bg-navy-900">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="lg:text-center mb-16">
+                    <h2 class="text-base text-gold-500 font-semibold tracking-wide uppercase">My Journey</h2>
+                    <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-white sm:text-4xl font-serif">
+                        Experience & Leadership
+                    </p>
+                    <div class="mt-4 w-16 h-1 bg-gold-500 mx-auto rounded"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Experience Card 1 -->
+                    <div class="bg-navy-800 rounded-xl p-8 border border-navy-700 hover:border-gold-500/50 transition-all duration-300 shadow-lg relative group">
+                        <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                            <i class="fa-solid fa-gears text-6xl text-gold-500"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-1">CNC & Conventional Machine Operator (Intern)</h3>
+                        <p class="text-gold-400 text-sm mb-4">SMKN 1 Gempol Workshop | [Month, Year] – [Month, Year]</p>
+                        <ul class="space-y-3 text-gray-300 list-disc list-outside ml-4">
+                            <li>Manufactured precision mechanical components achieving 95% dimensional accuracy by efficiently operating CNC, Lathe, and Milling machines according to engineering blueprints.</li>
+                            <li>Maintained continuous production workflow by setting up machine parameters, calibrating cutting tools, and verifying material specifications prior to operation.</li>
+                            <li>Ensured adherence to strict workplace safety standards by maintaining a clean work environment and following standardized operating procedures (SOPs).</li>
+                        </ul>
+                    </div>
+
+                    <!-- Experience Card 2 -->
+                    <div class="bg-navy-800 rounded-xl p-8 border border-navy-700 hover:border-gold-500/50 transition-all duration-300 shadow-lg relative group">
+                         <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                            <i class="fa-solid fa-wrench text-6xl text-gold-500"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-1">Maintenance Technician Intern</h3>
+                        <p class="text-gold-400 text-sm mb-4">SMKN 1 Gempol Workshop | [Month, Year] – [Month, Year]</p>
+                        <ul class="space-y-3 text-gray-300 list-disc list-outside ml-4">
+                            <li>Reduced potential machine downtime by executing scheduled preventative maintenance and performing routine inspections on industrial machinery.</li>
+                            <li>Restored optimal equipment functionality by effectively diagnosing mechanical issues, disassembling faulty components, and replacing defective parts.</li>
+                            <li>Supported the senior maintenance team in recording equipment performance and repair logs to improve long-term machine reliability.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Leadership Section -->
+                <h3 class="text-2xl font-bold text-white mt-16 mb-8 text-center font-serif">Leadership & Community Engagement</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                     <!-- Leadership Card 1 -->
+                     <div class="bg-navy-800 rounded-xl p-8 border border-navy-700 hover:border-gold-500/50 transition-all duration-300 shadow-lg relative group">
+                        <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                           <i class="fa-solid fa-users text-6xl text-gold-500"></i>
+                       </div>
+                       <h3 class="text-xl font-bold text-white mb-1">Active Member & Youth Organizer</h3>
+                       <p class="text-gold-400 text-sm mb-4">Nahdlatul Ulama Youth (IPNU, PAC GP ANSOR) & Remaja Masjid | [Year] – Present</p>
+                       <ul class="space-y-3 text-gray-300 list-disc list-outside ml-4">
+                           <li>Fostered strong community relations and teamwork by actively coordinating and participating in local community service and religious events.</li>
+                           <li>Demonstrated organizational commitment and dependability by collaborating with diverse group members to execute local programs successfully.</li>
+                       </ul>
+                   </div>
+                   
+                   <!-- Leadership Card 2 -->
+                   <div class="bg-navy-800 rounded-xl p-8 border border-navy-700 hover:border-gold-500/50 transition-all duration-300 shadow-lg relative group">
+                        <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                           <i class="fa-solid fa-school text-6xl text-gold-500"></i>
+                       </div>
+                       <h3 class="text-xl font-bold text-white mb-1">Student Council Member (OSIS)</h3>
+                       <p class="text-gold-400 text-sm mb-4">[Name of your SMP] | [Year] – [Year]</p>
+                       <ul class="space-y-3 text-gray-300 list-disc list-outside ml-4">
+                           <li>Supported the successful execution of school-wide events by assisting in logistical planning and collaborating with fellow student council members.</li>
+                       </ul>
+                   </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="py-20 bg-navy-800">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="lg:text-center mb-16">
+                    <h2 class="text-base text-gold-500 font-semibold tracking-wide uppercase">Expertise</h2>
+                    <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-white sm:text-4xl font-serif">
+                        My Skills
+                    </p>
+                    <div class="mt-4 w-16 h-1 bg-gold-500 mx-auto rounded"></div>
+                </div>
+
+                <div class="bg-navy-900 rounded-2xl p-8 lg:p-12 shadow-xl border border-navy-700">
+                    <div class="mb-12">
+                        <h3 class="text-xl font-bold text-white mb-6 flex items-center border-b border-navy-700 pb-2">
+                            <i class="fa-solid fa-microchip text-gold-500 mr-3"></i> Hard Skills
+                        </h3>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="px-4 py-2 bg-navy-700/50 text-gold-400 rounded-full border border-navy-700 text-sm font-medium hover:bg-navy-700 hover:text-gold-500 transition-colors cursor-default">CNC Machining</span>
+                            <span class="px-4 py-2 bg-navy-700/50 text-gold-400 rounded-full border border-navy-700 text-sm font-medium hover:bg-navy-700 hover:text-gold-500 transition-colors cursor-default">Lathe & Milling Operations</span>
+                            <span class="px-4 py-2 bg-navy-700/50 text-gold-400 rounded-full border border-navy-700 text-sm font-medium hover:bg-navy-700 hover:text-gold-500 transition-colors cursor-default">Preventative Maintenance</span>
+                            <span class="px-4 py-2 bg-navy-700/50 text-gold-400 rounded-full border border-navy-700 text-sm font-medium hover:bg-navy-700 hover:text-gold-500 transition-colors cursor-default">Mechanical Troubleshooting</span>
+                            <span class="px-4 py-2 bg-navy-700/50 text-gold-400 rounded-full border border-navy-700 text-sm font-medium hover:bg-navy-700 hover:text-gold-500 transition-colors cursor-default">Blueprint/Technical Drawing Reading</span>
+                            <span class="px-4 py-2 bg-navy-700/50 text-gold-400 rounded-full border border-navy-700 text-sm font-medium hover:bg-navy-700 hover:text-gold-500 transition-colors cursor-default">Precision Measurement Tools</span>
+                            <span class="px-4 py-2 bg-navy-700/50 text-gold-400 rounded-full border border-navy-700 text-sm font-medium hover:bg-navy-700 hover:text-gold-500 transition-colors cursor-default">Machine Calibration</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-bold text-white mb-6 flex items-center border-b border-navy-700 pb-2">
+                            <i class="fa-regular fa-lightbulb text-gold-500 mr-3"></i> Soft Skills
+                        </h3>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="px-4 py-2 bg-navy-800 text-gray-300 rounded-full border border-navy-700 text-sm font-medium hover:border-gold-500/50 transition-colors cursor-default">Detail-Oriented</span>
+                            <span class="px-4 py-2 bg-navy-800 text-gray-300 rounded-full border border-navy-700 text-sm font-medium hover:border-gold-500/50 transition-colors cursor-default">Strong Work Ethic</span>
+                            <span class="px-4 py-2 bg-navy-800 text-gray-300 rounded-full border border-navy-700 text-sm font-medium hover:border-gold-500/50 transition-colors cursor-default">Team Collaboration</span>
+                            <span class="px-4 py-2 bg-navy-800 text-gray-300 rounded-full border border-navy-700 text-sm font-medium hover:border-gold-500/50 transition-colors cursor-default">Active Listening</span>
+                            <span class="px-4 py-2 bg-navy-800 text-gray-300 rounded-full border border-navy-700 text-sm font-medium hover:border-gold-500/50 transition-colors cursor-default">Dependability</span>
+                            <span class="px-4 py-2 bg-navy-800 text-gray-300 rounded-full border border-navy-700 text-sm font-medium hover:border-gold-500/50 transition-colors cursor-default">Problem Solving</span>
+                            <span class="px-4 py-2 bg-navy-800 text-gray-300 rounded-full border border-navy-700 text-sm font-medium hover:border-gold-500/50 transition-colors cursor-default">Continuous Learning</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-20 bg-navy-900">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-base text-gold-500 font-semibold tracking-wide uppercase">Get In Touch</h2>
+                    <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-white sm:text-4xl font-serif">
+                        Let's Work Together
+                    </p>
+                    <div class="mt-4 w-16 h-1 bg-gold-500 mx-auto rounded"></div>
+                    <p class="mt-4 text-lg text-gray-400">
+                        I am currently looking for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!
+                    </p>
+                </div>
+
+                <div class="bg-navy-800 rounded-2xl p-8 border border-navy-700 shadow-2xl flex flex-col items-center">
+                    <div class="w-full flex flex-col sm:flex-row justify-center items-center gap-8 mb-8">
+                        <a href="mailto:alif.afandi@email.com" class="flex flex-col items-center text-gray-300 hover:text-gold-500 transition-colors group">
+                            <div class="w-16 h-16 rounded-full bg-navy-900 border border-navy-700 flex items-center justify-center mb-3 group-hover:border-gold-500 group-hover:shadow-[0_0_15px_rgba(238,155,0,0.3)] transition-all">
+                                <i class="fa-solid fa-envelope text-2xl text-gold-500"></i>
+                            </div>
+                            <span class="font-medium">alif.afandi@email.com</span>
+                        </a>
+                        <a href="tel:+6283897955862" class="flex flex-col items-center text-gray-300 hover:text-gold-500 transition-colors group">
+                            <div class="w-16 h-16 rounded-full bg-navy-900 border border-navy-700 flex items-center justify-center mb-3 group-hover:border-gold-500 group-hover:shadow-[0_0_15px_rgba(238,155,0,0.3)] transition-all">
+                                <i class="fa-solid fa-phone text-2xl text-gold-500"></i>
+                            </div>
+                            <span class="font-medium">+62 838-9795-5862</span>
+                        </a>
+                        <a href="https://linkedin.com/in/malifafandi" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center text-gray-300 hover:text-gold-500 transition-colors group">
+                            <div class="w-16 h-16 rounded-full bg-navy-900 border border-navy-700 flex items-center justify-center mb-3 group-hover:border-gold-500 group-hover:shadow-[0_0_15px_rgba(238,155,0,0.3)] transition-all">
+                                <i class="fa-brands fa-linkedin-in text-2xl text-gold-500"></i>
+                            </div>
+                            <span class="font-medium">LinkedIn Profile</span>
+                        </a>
+                    </div>
+                    
+                    <div class="text-center w-full border-t border-navy-700 pt-8 mt-4">
+                        <p class="text-sm text-gray-500 flex items-center justify-center">
+                            <i class="fa-solid fa-location-dot mr-2"></i> Pasuruan, East Java, Indonesia
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-navy-900 border-t border-navy-800 py-8 text-center text-gray-500 text-sm">
+        <p>&copy; 2026 M. Alif Afandi. All rights reserved.</p>
+        <p class="mt-2 italic">"Tidak ada usaha yang menghianati hasil."</p>
+    </footer>
+
+</body>
+</html>
